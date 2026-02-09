@@ -7,7 +7,7 @@ A minimal React + Tailwind CSS setup with Vite for fast development.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ehmughn/react-tailwindcss-setup \[my-project-name\]
+git clone https://github.com/ehmughn/react-tailwindcss-setup my-project-name
 cd my-project-name
 ```
 
